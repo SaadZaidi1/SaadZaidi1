@@ -1,63 +1,32 @@
-# 👋 Saad Zaidi – Backend & AI Engineer in Training
+# Saad Zaidi
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/saad-zaidi-42a253357" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-</p>
+## About Me
 
----
+I'm a third-year Computer Science student passionate about building robust backend systems and exploring the capabilities of artificial intelligence. I enjoy solving complex problems through clean code and practical implementations.
 
-## 🎯 Quick Pitch
-3rd-year CS student who ships:  
-✅ RESTful Flask/Django backends with Postgres & Docker  
-✅ Production RAG chatbots (GPT-4o, LangChain, Weaviate)  
-✅ ML models trained, evaluated and deployed to Render  
+## Motivations
 
----
+My drive stems from a genuine curiosity about how systems work at scale and how AI can augment human capabilities. I'm particularly interested in the intersection of backend engineering and machine learning, where I can build systems that are both performant and intelligent.
 
-## 🚀 Featured Projects
-| Project | Repo / Demo | Stack | Highlights |
-|--------|-------------|-------|------------|
-| **Django AI Feedback Inbox** | 📂 [GitHub](https://github.com/SaadZaidi1/django-ai-feedback) | Django 5, Postgres, Redis, Celery, GPT-4o-mini | Sentiment analysis, AI-driven feedback triage |
-| **Flask Starter Kit** | 📂 [GitHub](https://github.com/SaadZaidi1/flask-starter-kit) | Flask, SQLAlchemy, JWT | Auth, CRUD, blueprints, unit tests |
-| **Heart-Disease Predictor API** | 📂 [GitHub](https://github.com/SaadZaidi1/heart-disease-predictor) | Flask, scikit-learn, Docker | 87% F1, Swagger docs, deployed on Render |
+I believe in learning by building, which is why I focus on shipping complete projects rather than just tutorials. Each project teaches me something new about software architecture, deployment, or model optimization.
 
----
+## Technical Skills
 
-## 🛠️ Tech Arsenal
-```
-Languages     : Python, C++, JavaScript
-Backend       : Flask, Django, REST, JWT, Celery, Redis
-Databases     : PostgreSQL, SQLite
-ML / AI       : scikit-learn, TensorFlow, Hugging Face, OpenAI, LangChain
-Ops           : Docker, GitHub Actions, Render, Linux
-```
-*Italic = currently diving deeper*
+**Languages:** Python, C++, JavaScript
 
----
+**Backend Development:** Flask, Django, RESTful APIs, JWT authentication, Celery, Redis
 
-## 📚 What I’m Learning Now
-- **Django + Postgres + Redis** micro-services  
-- **Evaluation frameworks** for RAG (RAGAS, TruLens)  
-- **LoRA / QLoRA fine-tuning** on Llama 3 8B  
-- **Django deployment** best-practices (Gunicorn, Whitenoise, Nginx)
+**Databases:** PostgreSQL, SQLite
 
----
+**Machine Learning & AI:** scikit-learn, TensorFlow, Hugging Face, OpenAI APIs, LangChain, RAG systems
 
-## 📈 2025 Goals
-- [ ] Ship 3 production Django apps  
-- [ ] Contribute to open-source LangChain repo  
-- [ ] Secure summer internship in Backend / LLM-engineering role  
+**DevOps & Tools:** Docker, GitHub Actions, Render, Linux
 
-## 🤝 Let’s Connect
-- LinkedIn: [linkedin.com/in/saad-zaidi-42a253357](https://www.linkedin.com/in/saad-zaidi-42a253357)  
-- Email: saadzaidi129@gmail.com  
+## Current Focus
 
----
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SaadZaidi1&color=056bfa" alt="Profile Views" />
-</p>
+I'm currently deepening my knowledge in Django microservices architecture, exploring evaluation frameworks for Retrieval-Augmented Generation systems, and experimenting with fine-tuning large language models using LoRA techniques.
+
+## Get in Touch
+
+LinkedIn: https://www.linkedin.com/in/saad-zaidi-42a253357
+Email: saadzaidi129@gmail.com
